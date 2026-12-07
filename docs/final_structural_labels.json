@@ -1,0 +1,12 @@
+{
+  "purpose": "Supplemental development observations for unmistakable major surfaces, kept separate from the seven historical hardware observations.",
+  "provenance": "Visual comparison of supplied CAD render and original photo. Each surface can be identified from its outline and relation to adjacent assembly geometry. All TestCase1 views are related.",
+  "observations": [
+    {"case":"TestCase1","image":"BG_00.png","mask_value":2,"label":"PRESENT"},
+    {"case":"TestCase1","image":"BG_00_TestImage.png","mask_value":2,"label":"PRESENT"},
+    {"case":"TestCase1","image":"BG_00_TestImage2.png","mask_value":2,"label":"PRESENT"},
+    {"case":"TestCase1","image":"BG_00_TestImage3.png","mask_value":2,"label":"PRESENT"},
+    {"case":"TestCase2","image":"BG_00.png","mask_value":2,"label":"PRESENT"},
+    {"case":"TestCase2","image":"BG_00.png","mask_value":32,"label":"PRESENT"}
+  ]
+}

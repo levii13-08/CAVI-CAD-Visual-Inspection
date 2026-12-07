@@ -1,0 +1,13 @@
+{
+  "scales": [0.9, 1.0, 1.1],
+  "angles": [-15, 0, 15],
+  "search_radii_diameters": [0.45, 1.5],
+  "max_candidates": 4,
+  "absence": {"max_core_edges": 0.018, "hole_contrast": 3, "hole_range": 20,
+              "flat_range": 5, "flat_contrast": 13},
+  "classes": {
+    "washer": {"edge_max": 0.045, "luminance_min": 2, "texture_min": 3},
+    "bolt": {"edge_max": 0.035, "luminance_min": 3, "texture_min": 3},
+    "nut": {"edge_max": 0.035, "luminance_min": 3, "texture_min": 3}
+  }
+}

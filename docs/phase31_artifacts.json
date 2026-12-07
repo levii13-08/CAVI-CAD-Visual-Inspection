@@ -1,0 +1,554 @@
+[
+  {
+    "path": "outputs/diagnostics/registration31/comparison.json",
+    "bytes": 23524,
+    "sha256": "a9b3f804a6ecf537f27c5851655df218d819a27906c3b5d75c3c6cf535b56b02",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/final_overlays.jpg",
+    "bytes": 149608,
+    "sha256": "cc0b8a4486f9352bfc0536dc63269040d8be9e411e52f9882612bdf9f9028f1f",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1_BG_00_landmarks.jpg",
+    "bytes": 158418,
+    "sha256": "61c55c55502bc31f6ae4bac1c0373c0dd76319d2c42cc2000cc0f9c16f560242",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1_BG_00_TestImage2_landmarks.jpg",
+    "bytes": 159000,
+    "sha256": "ed9654a74ddad231c9a5149180e9cf02d80c9c047d44e7ce56418c986413ae86",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1_BG_00_TestImage3_landmarks.jpg",
+    "bytes": 158836,
+    "sha256": "ff05539b38f76e5b54f2d9d6cdd67536052a9db4d116529dabebeac1dda900fa",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1_BG_00_TestImage_landmarks.jpg",
+    "bytes": 158042,
+    "sha256": "351e5f05a0ad2fcecdaa796c41f58b365b354b4f3ed83271fc92e3bc3d8d230e",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2_BG_00_landmarks.jpg",
+    "bytes": 83140,
+    "sha256": "b8d79c235c5d95cc59ad372b030fe68fc3424dc48b40d3b2193773dffa7bd71a",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T112532Z_7d8989f06c/after_hypothesis.png",
+    "bytes": 897251,
+    "sha256": "3bd33a6478a99c8596e5e51af808bfdddd7fb0b923cb9216c30c00b1b3e22fee",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T112532Z_7d8989f06c/before_unregistered.png",
+    "bytes": 786627,
+    "sha256": "b739a3d750659e96ec792675aa0696dcfd086202bd43f1de70db50a44c75e29d",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T112532Z_7d8989f06c/real_edges.png",
+    "bytes": 70904,
+    "sha256": "f114b55d2e2c268a20820ab496b865db7aebd78012423206855a5b5fe54beae0",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T112532Z_7d8989f06c/registration.json",
+    "bytes": 41837,
+    "sha256": "bb65469b6febafd29c6471831d30ae6f5515148f06261381b5af21de5e2e9fac",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T112532Z_7d8989f06c/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113225Z_4f2d85829a/after_hypothesis.png",
+    "bytes": 897503,
+    "sha256": "5d1048e3c9b777d098f85cf53c8a6d5d2cfd57b27a841a4fca6674e8966d6ad7",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113225Z_4f2d85829a/before_unregistered.png",
+    "bytes": 786627,
+    "sha256": "b739a3d750659e96ec792675aa0696dcfd086202bd43f1de70db50a44c75e29d",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113225Z_4f2d85829a/dino_correspondences.png",
+    "bytes": 1008295,
+    "sha256": "b36dcc68b68a805d2a888ec153935b87906155acbbece941b8527c9ac9dbc591",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113225Z_4f2d85829a/real_edges.png",
+    "bytes": 70904,
+    "sha256": "f114b55d2e2c268a20820ab496b865db7aebd78012423206855a5b5fe54beae0",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113225Z_4f2d85829a/registration.json",
+    "bytes": 42322,
+    "sha256": "4d6adc4c07b4a0dc7880128ff07f51c476b60d81f26f6492119c8704adfced3d",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113225Z_4f2d85829a/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113415Z_1d4db97e18/after_hypothesis.png",
+    "bytes": 897503,
+    "sha256": "5d1048e3c9b777d098f85cf53c8a6d5d2cfd57b27a841a4fca6674e8966d6ad7",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113415Z_1d4db97e18/before_unregistered.png",
+    "bytes": 786627,
+    "sha256": "b739a3d750659e96ec792675aa0696dcfd086202bd43f1de70db50a44c75e29d",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113415Z_1d4db97e18/dino_correspondences.png",
+    "bytes": 1008295,
+    "sha256": "b36dcc68b68a805d2a888ec153935b87906155acbbece941b8527c9ac9dbc591",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113415Z_1d4db97e18/real_edges.png",
+    "bytes": 70904,
+    "sha256": "f114b55d2e2c268a20820ab496b865db7aebd78012423206855a5b5fe54beae0",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113415Z_1d4db97e18/registration.json",
+    "bytes": 42323,
+    "sha256": "92369a3c3eeea3493aca7fbf9498e5447083e51d2600b397759b940f86bb9c59",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00/20261207T113415Z_1d4db97e18/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T112536Z_de91793abf/after_hypothesis.png",
+    "bytes": 895925,
+    "sha256": "413033b632c68d70bfd4c6b917200fa9e4fb4c9ec4a85dcd2eba87183c32056c",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T112536Z_de91793abf/before_unregistered.png",
+    "bytes": 785128,
+    "sha256": "d52f68f327f2f9d202ae9c48df8d587664b0ac41b330bc1bb6fa599d86fabbe4",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T112536Z_de91793abf/real_edges.png",
+    "bytes": 70475,
+    "sha256": "fbf584a95be001e1701cd9b0b0b49bbfbd58510692a6111a551bd5fb42965f48",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T112536Z_de91793abf/registration.json",
+    "bytes": 41473,
+    "sha256": "f1fbdf69f54a0557ea086141eb50a0ab828dc6d5d3a77b7e7d01e356ad1d394c",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T112536Z_de91793abf/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113233Z_84e409664f/after_hypothesis.png",
+    "bytes": 896221,
+    "sha256": "fd03fb8d1b90f06e1b06247bf6c6201369f902a0f0401b6d6366530a2252a17a",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113233Z_84e409664f/before_unregistered.png",
+    "bytes": 785128,
+    "sha256": "d52f68f327f2f9d202ae9c48df8d587664b0ac41b330bc1bb6fa599d86fabbe4",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113233Z_84e409664f/dino_correspondences.png",
+    "bytes": 1001072,
+    "sha256": "21f03cbf06a103b756b5ee49ac8bcb2b7a287ae36d5e031bfa82e13a032f1199",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113233Z_84e409664f/real_edges.png",
+    "bytes": 70475,
+    "sha256": "fbf584a95be001e1701cd9b0b0b49bbfbd58510692a6111a551bd5fb42965f48",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113233Z_84e409664f/registration.json",
+    "bytes": 42006,
+    "sha256": "b579bfe752ecdfecaed515cb9bb127afca6968b287022feb5655a1d80ca896b8",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113233Z_84e409664f/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113417Z_5b1b40594a/after_hypothesis.png",
+    "bytes": 896221,
+    "sha256": "fd03fb8d1b90f06e1b06247bf6c6201369f902a0f0401b6d6366530a2252a17a",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113417Z_5b1b40594a/before_unregistered.png",
+    "bytes": 785128,
+    "sha256": "d52f68f327f2f9d202ae9c48df8d587664b0ac41b330bc1bb6fa599d86fabbe4",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113417Z_5b1b40594a/dino_correspondences.png",
+    "bytes": 1001072,
+    "sha256": "21f03cbf06a103b756b5ee49ac8bcb2b7a287ae36d5e031bfa82e13a032f1199",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113417Z_5b1b40594a/real_edges.png",
+    "bytes": 70475,
+    "sha256": "fbf584a95be001e1701cd9b0b0b49bbfbd58510692a6111a551bd5fb42965f48",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113417Z_5b1b40594a/registration.json",
+    "bytes": 42006,
+    "sha256": "95a7e09f3936e7439c9696bcc5ea879eb9b7303cd632e7c370521abeb9472d36",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage/20261207T113417Z_5b1b40594a/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T112540Z_b41bb4c33a/after_hypothesis.png",
+    "bytes": 897727,
+    "sha256": "aa713aaf6ef0ba7ed5466d7f4d029bc61e5e47fe2d1dda628a1ef82a3daefe53",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T112540Z_b41bb4c33a/before_unregistered.png",
+    "bytes": 787161,
+    "sha256": "b4cbb2a35affbaca6dc1f61204069e94f862de10be0c07988b036e3fbdb58551",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T112540Z_b41bb4c33a/real_edges.png",
+    "bytes": 71168,
+    "sha256": "55cfad4ac26b37b1cd3b3fa816424019bdea898712ff590afcc27e01f370a8e2",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T112540Z_b41bb4c33a/registration.json",
+    "bytes": 42613,
+    "sha256": "448cf90f02130ca549479a4fae95622f0aad8949bd5d9032447eddd4032b5570",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T112540Z_b41bb4c33a/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113236Z_2cb7b35a30/after_hypothesis.png",
+    "bytes": 897965,
+    "sha256": "b03631c4088ef1e1f9731dca2705804d665faf75264edba3d5e2c60bedf5bab5",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113236Z_2cb7b35a30/before_unregistered.png",
+    "bytes": 787161,
+    "sha256": "b4cbb2a35affbaca6dc1f61204069e94f862de10be0c07988b036e3fbdb58551",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113236Z_2cb7b35a30/dino_correspondences.png",
+    "bytes": 1007249,
+    "sha256": "9d58a5bf1a5d481280d46242873165ff1d343011d512bc9e5fae339488156fcc",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113236Z_2cb7b35a30/real_edges.png",
+    "bytes": 71168,
+    "sha256": "55cfad4ac26b37b1cd3b3fa816424019bdea898712ff590afcc27e01f370a8e2",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113236Z_2cb7b35a30/registration.json",
+    "bytes": 43098,
+    "sha256": "3808cdb19c21967ae30291d1f66f4fd88e6029d510a3934ae54067ea335154d3",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113236Z_2cb7b35a30/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113418Z_b47eb0217f/after_hypothesis.png",
+    "bytes": 897965,
+    "sha256": "b03631c4088ef1e1f9731dca2705804d665faf75264edba3d5e2c60bedf5bab5",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113418Z_b47eb0217f/before_unregistered.png",
+    "bytes": 787161,
+    "sha256": "b4cbb2a35affbaca6dc1f61204069e94f862de10be0c07988b036e3fbdb58551",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113418Z_b47eb0217f/dino_correspondences.png",
+    "bytes": 1007249,
+    "sha256": "9d58a5bf1a5d481280d46242873165ff1d343011d512bc9e5fae339488156fcc",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113418Z_b47eb0217f/real_edges.png",
+    "bytes": 71168,
+    "sha256": "55cfad4ac26b37b1cd3b3fa816424019bdea898712ff590afcc27e01f370a8e2",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113418Z_b47eb0217f/registration.json",
+    "bytes": 43096,
+    "sha256": "fd3cfcceae8ea2600e4d2827cac1a17b8f05a9a2428255c555e36120ebe99a85",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage2/20261207T113418Z_b47eb0217f/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T112544Z_68f76863cf/after_hypothesis.png",
+    "bytes": 897082,
+    "sha256": "696f000d3535d244f6dfb80dc1f1b679ca2985745ac62d8efdfc57762520b689",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T112544Z_68f76863cf/before_unregistered.png",
+    "bytes": 786418,
+    "sha256": "dca68480d5038ce2ffa4f4a2691e0e29af0ee00adc5152a2e3b56e4c322bcd1e",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T112544Z_68f76863cf/real_edges.png",
+    "bytes": 70900,
+    "sha256": "86aedb6ce2ba17d9fba786f403b1ff866379a27e56d1fb6f318b8fd616dc5830",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T112544Z_68f76863cf/registration.json",
+    "bytes": 41872,
+    "sha256": "f5d3c8e296cc4a570bd66524068860aaabf6637c8b6fe3e9c15b5c58e3b03da6",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T112544Z_68f76863cf/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113239Z_ac30b92ce4/after_hypothesis.png",
+    "bytes": 897331,
+    "sha256": "56900e86a084268d6b72bd4944c17f7efb4b772807831d1908cde92ee24298e9",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113239Z_ac30b92ce4/before_unregistered.png",
+    "bytes": 786418,
+    "sha256": "dca68480d5038ce2ffa4f4a2691e0e29af0ee00adc5152a2e3b56e4c322bcd1e",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113239Z_ac30b92ce4/dino_correspondences.png",
+    "bytes": 1006800,
+    "sha256": "2bb2affdda346d704a39ebabd618eea0bafe20ea926e9bc4d99e7c3137d29cce",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113239Z_ac30b92ce4/real_edges.png",
+    "bytes": 70900,
+    "sha256": "86aedb6ce2ba17d9fba786f403b1ff866379a27e56d1fb6f318b8fd616dc5830",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113239Z_ac30b92ce4/registration.json",
+    "bytes": 42357,
+    "sha256": "4ec55a660f5a8ffcd3e0e3f5293f27d26ef0218961bcdeb9f2a4a39bdeb4633b",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113239Z_ac30b92ce4/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113420Z_7c3d0fa20b/after_hypothesis.png",
+    "bytes": 897331,
+    "sha256": "56900e86a084268d6b72bd4944c17f7efb4b772807831d1908cde92ee24298e9",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113420Z_7c3d0fa20b/before_unregistered.png",
+    "bytes": 786418,
+    "sha256": "dca68480d5038ce2ffa4f4a2691e0e29af0ee00adc5152a2e3b56e4c322bcd1e",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113420Z_7c3d0fa20b/dino_correspondences.png",
+    "bytes": 1006800,
+    "sha256": "2bb2affdda346d704a39ebabd618eea0bafe20ea926e9bc4d99e7c3137d29cce",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113420Z_7c3d0fa20b/real_edges.png",
+    "bytes": 70900,
+    "sha256": "86aedb6ce2ba17d9fba786f403b1ff866379a27e56d1fb6f318b8fd616dc5830",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113420Z_7c3d0fa20b/registration.json",
+    "bytes": 42357,
+    "sha256": "bfaf03fc660d806528131c03fa45b9c329fa02b4491d063d4462779ca2b710e9",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase1/BG_00_TestImage3/20261207T113420Z_7c3d0fa20b/structural_anchors.png",
+    "bytes": 3419,
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T112553Z_bb209f6719/after_hypothesis.png",
+    "bytes": 546643,
+    "sha256": "f4b221815760fb07ff7a2305c8fd4d5a17ca45be93ee8aa7ea1cfff1fbc0f44c",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T112553Z_bb209f6719/before_unregistered.png",
+    "bytes": 479754,
+    "sha256": "d7e91d1eb525a4eb47a8c4e0268d9fa06c2054b9e0fbd035cdfae857f4837160",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T112553Z_bb209f6719/real_edges.png",
+    "bytes": 32160,
+    "sha256": "c043c974ce62bd6741db5a2d51ad0b9014b6e105dd574f8e1a1b3de2bf8de417",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T112553Z_bb209f6719/registration.json",
+    "bytes": 38143,
+    "sha256": "509f07a49686e4152409ca893834986442a8fedf7c46fcecb38bdaa5be80d3fb",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T112553Z_bb209f6719/structural_anchors.png",
+    "bytes": 3962,
+    "sha256": "715642215456ea3f0a4dee2f3b389bdef35d046cf61d1b1c0596474f0ad39140",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113245Z_656ffca0bf/after_hypothesis.png",
+    "bytes": 546643,
+    "sha256": "f4b221815760fb07ff7a2305c8fd4d5a17ca45be93ee8aa7ea1cfff1fbc0f44c",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113245Z_656ffca0bf/before_unregistered.png",
+    "bytes": 479754,
+    "sha256": "d7e91d1eb525a4eb47a8c4e0268d9fa06c2054b9e0fbd035cdfae857f4837160",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113245Z_656ffca0bf/dino_correspondences.png",
+    "bytes": 680141,
+    "sha256": "32a3e7825b3ef20f01ed2892f352a070d42eebf2e3b5ad5e53600784d580cbc9",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113245Z_656ffca0bf/real_edges.png",
+    "bytes": 32160,
+    "sha256": "c043c974ce62bd6741db5a2d51ad0b9014b6e105dd574f8e1a1b3de2bf8de417",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113245Z_656ffca0bf/registration.json",
+    "bytes": 38892,
+    "sha256": "51e95b36957d3fb7791af0d0640bc9f07a649d2f14b794f7043f707144f41e48",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113245Z_656ffca0bf/structural_anchors.png",
+    "bytes": 3962,
+    "sha256": "715642215456ea3f0a4dee2f3b389bdef35d046cf61d1b1c0596474f0ad39140",
+    "status": "superseded"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113425Z_d6150e8774/after_hypothesis.png",
+    "bytes": 546643,
+    "sha256": "f4b221815760fb07ff7a2305c8fd4d5a17ca45be93ee8aa7ea1cfff1fbc0f44c",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113425Z_d6150e8774/before_unregistered.png",
+    "bytes": 479754,
+    "sha256": "d7e91d1eb525a4eb47a8c4e0268d9fa06c2054b9e0fbd035cdfae857f4837160",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113425Z_d6150e8774/dino_correspondences.png",
+    "bytes": 680141,
+    "sha256": "32a3e7825b3ef20f01ed2892f352a070d42eebf2e3b5ad5e53600784d580cbc9",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113425Z_d6150e8774/real_edges.png",
+    "bytes": 32160,
+    "sha256": "c043c974ce62bd6741db5a2d51ad0b9014b6e105dd574f8e1a1b3de2bf8de417",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113425Z_d6150e8774/registration.json",
+    "bytes": 38892,
+    "sha256": "f05bad228b27ba92e392c943b063efae38a490b778781890f23929841ad3dee8",
+    "status": "final"
+  },
+  {
+    "path": "outputs/diagnostics/registration31/TestCase2/BG_00/20261207T113425Z_d6150e8774/structural_anchors.png",
+    "bytes": 3962,
+    "sha256": "715642215456ea3f0a4dee2f3b389bdef35d046cf61d1b1c0596474f0ad39140",
+    "status": "final"
+  }
+]

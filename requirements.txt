@@ -1,0 +1,2 @@
+# Install the package and Streamlit application from this checkout.
+-e .[dashboard]

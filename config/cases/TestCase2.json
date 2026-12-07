@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "case": "TestCase2",
+  "cad": "FG_00.png",
+  "mask": "Mask_00_00.bmp",
+  "mapping": "0000.json",
+  "inspections": ["BG_00.png"],
+  "mapping_key": "0000_00.bmp",
+  "role_evidence": "Phase 0 visual audit: FG is CAD, BG is a photograph; mask silhouette corresponds to FG. No verified clean reference.",
+  "mask_alias_reason": "Original JSON refers to absent 0000_00.bmp. Supplied Mask_00_00.bmp has matching dimensions, visually aligned regions, and CAD/nonzero-mask support IoU 0.99846. Original files and JSON key are preserved."
+}

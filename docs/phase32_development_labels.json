@@ -1,0 +1,24 @@
+{
+  "purpose": "Development-only visual annotations. Runtime code must not read this file.",
+  "provenance": "Same-agent visual review of original-resolution photo crops and the CAD stencil overlays. No detector predictions were used. Identities refer to visible CAD stencil regions, not a verified bill of materials. Unlisted identities have no evaluation label.",
+  "known_good_reference": null,
+  "groups": {
+    "TestCase1": "Keep all four images together due to exact pixel agreement outside localized edits.",
+    "TestCase2": "One view. Absence labels refer to observable matching cover bolt positions within the supplied view."
+  },
+  "observations": [
+    {"case": "TestCase1", "image": "BG_00.png", "mask_value": 10, "label": "PRESENT", "reason": "Visible upper-right ring surrounding the head."},
+    {"case": "TestCase1", "image": "BG_00_TestImage.png", "mask_value": 10, "label": "ABSENT", "reason": "Rendered edit replaces the upper-right ring and head. This is a photo-based removal example."},
+    {"case": "TestCase1", "image": "BG_00_TestImage2.png", "mask_value": 10, "label": "PRESENT", "reason": "Upper-right washer remains visibly identifiable despite edited orientation and texture."},
+    {"case": "TestCase2", "image": "BG_00.png", "mask_value": 28, "label": "PRESENT", "reason": "Visible lower-left cover bolt head."},
+    {"case": "TestCase2", "image": "BG_00.png", "mask_value": 29, "label": "PRESENT", "reason": "Visible lower-right cover bolt head."},
+    {"case": "TestCase2", "image": "BG_00.png", "mask_value": 30, "label": "ABSENT", "reason": "Exposed upper-left cover hole with no head. Hidden hardware excluded."},
+    {"case": "TestCase2", "image": "BG_00.png", "mask_value": 31, "label": "ABSENT", "reason": "Exposed upper-right cover hole with no head. Hidden hardware excluded."}
+  ],
+  "ambiguities": [
+    "TestCase1 head CAD names say hex nut. The photograph alone does not establish the exact nut versus bolt identity or installation orientation. These head IDs are unscored.",
+    "TestCase1 BG_00_TestImage3.png visibly alters the upper-left head area. No verdict is assigned to the altered head or ring for evaluation.",
+    "The base photograph shows multiple assembled fasteners, but cannot establish complete assembly or serve as verified normal reference.",
+    "TestCase2 upper openings establish no visible heads at the mapped positions. Out-of-view displacement and hidden nuts cannot be verified."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "case": "TestCase1",
+  "cad": "FG_00.png",
+  "mask": "Mask_00_00.bmp",
+  "mapping": "0000.json",
+  "inspections": ["BG_00.png", "BG_00_TestImage.png", "BG_00_TestImage2.png", "BG_00_TestImage3.png"],
+  "mapping_key": "Mask_00_00.bmp",
+  "role_evidence": "Phase 0 visual audit: FG is CAD and corresponds to mask; BG inputs are photographs/photo-based variants. No verified clean reference."
+}

@@ -1,0 +1,35 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp*/
+*.egg-info/
+build/
+dist/
+.cache/
+weights/
+outputs/
+logs/
+*.tmp
+# Original inputs stay local; never delete or regenerate dataset/.
+/dataset/
+
+# Local credentials and machine settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Test, coverage and build artifacts
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.ruff_cache/
+.mypy_cache/
+*.log

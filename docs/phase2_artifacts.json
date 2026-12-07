@@ -1,0 +1,914 @@
+[
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/075f80f8738cfd5d2233_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 105697,
+    "sha256": "53009b58b277fc904ee89083b73cc0b4665e88917e57eb5aa5b7f5b113756f0d"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/075f80f8738cfd5d2233_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 19157,
+    "sha256": "806e8919f9795347714c4e36ebf289b0b861943a19b83d6fdfee1c5feba26dcb"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/075f80f8738cfd5d2233_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 1899,
+    "sha256": "e450f61b56dacea4770e3034524f845e834018d0ad7a47920d63312bd87e11b2"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/1064004dfb913abeec0f_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 8074,
+    "sha256": "7ce4eaa4333967d98170dadcacc2eec424c9bca769fff4f155f1389e0121976d"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/1064004dfb913abeec0f_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 18912,
+    "sha256": "646278ebb32b9149c38ead2070010c3b91589a578c0c2c334dbd2c310dafbfd1"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/1064004dfb913abeec0f_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 475,
+    "sha256": "06277ea29e194a5c6a765f64ce0dab5643255c7d5013f13e115b3842641e4c97"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/193b6d5a5819732c981c_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 54448,
+    "sha256": "d4a92aad8ece94ec22cd47ebfbea477961337d56efe5a437358539ed7f54b83d"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/193b6d5a5819732c981c_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 18039,
+    "sha256": "7a0aaafdbe73417184cac2ad44ec427c4b7c4414808bde4980bfa5dd97cffe8f"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/193b6d5a5819732c981c_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 927,
+    "sha256": "d36d3dc7d6ba4045ec5a358aa3645b4275ed5b199158bc86444c02aab5efa690"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/39c11c50038acb45554d_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17668,
+    "sha256": "7701822a44a37261f9b6dc7a409e862a8ded7bd83748bbca46c75b095916a9e0"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/42a87e36f1af3e7f4076_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17157,
+    "sha256": "5f1749e098fc46a7b8018cae79388c1e9c28160d135b84c59db0f58348901a2b"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/4a7d16c7836eb89f5993_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 105037,
+    "sha256": "d38a53fb9bb0d84f87d2c033709ad919187cb1fa47da89641c863f93d2c36f1f"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/4a7d16c7836eb89f5993_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 19897,
+    "sha256": "d3adfe836b1c7c23c4f0c8825b4c19c5e7b14fb3037f78a0f8d5de47c028d5dc"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/4a7d16c7836eb89f5993_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 2041,
+    "sha256": "f682b50ad79a20efc9026e5da6b04bce7d4bf3b5bd8192e77650485ada577a75"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/53163e3402938b73e75d_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 18144,
+    "sha256": "490375b09127dae4f78e520f70e60dd452faf6edc79566f78e7ee9fbbe5fdb1a"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/5521d6aa598d5ffa17da_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17457,
+    "sha256": "cc051d62beb11f25843577dad27b6488be2f1c524aafffe6ff23cfa2d2f0d543"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/59384c187b9e7e97667f_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 18538,
+    "sha256": "c5b3199aafd2a3d53a22db07bf85d223994771024e3ffc79ea81de7dea442484"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/5d3e177a8b8f3c048388_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 36838,
+    "sha256": "7e412fb2a75fbba509c63eab3aa4b70871d134f00afbb4097a3862e8dd2184a1"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/5d3e177a8b8f3c048388_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17857,
+    "sha256": "0be6c3f0b5e1e053da36ace239278de3521a50de3b22bb0572560f2871a77c92"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/5d3e177a8b8f3c048388_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 736,
+    "sha256": "a5ff64c60db913174eae77547568618dec4c07d5c2c1ee483a9bc772bb7c8097"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/5d9ee150dc49f7546ecd_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17355,
+    "sha256": "70a4ab1354092d43da2f3f1a754c6c65796f7ddd632c986b7ba581e57b48d6e0"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/66ecf619b38841da59ac_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 61782,
+    "sha256": "edcadcff22ec9c0ec3571178559f441bcfba85fd44f21aa23c919a6165900e3d"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/66ecf619b38841da59ac_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 18122,
+    "sha256": "affc2a750831720cd05e43569928ef90841ed4e85e2a122786727074f0d1a2ea"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/66ecf619b38841da59ac_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 1003,
+    "sha256": "e23700e6230c2b93ae167de64ad08b4cf1ddc241d34f1ee5a55333adfd3963a2"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/698922c41fedfc74e098_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 19019,
+    "sha256": "8e2b0e0b0850aaba7e5eb01ca787402e4634564b7c5fbcfa75386273cb6a82ef"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/72718c3f0ecef9e8453f_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17458,
+    "sha256": "ecb8e940133fc75058fd69a7046814629330f270294ab21b44c42d6bdbb97c28"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/7849a217e8d9b814a6ac_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 67991,
+    "sha256": "4a0351fbdeccbe94d8798639c9c9fceede7a327d72ee467412127fd78a6a19c3"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/7849a217e8d9b814a6ac_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 18220,
+    "sha256": "655eaab83b047553128d6adc7b33d3e9871bbc7084c21c9b741091573666bdc1"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/7849a217e8d9b814a6ac_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 1079,
+    "sha256": "5f18e4f1072c1be759a4b61fa9383f41a4dd31f8f8c8db6faee83496ba6aed46"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/78c84bda16061aada8b6_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17157,
+    "sha256": "5f1749e098fc46a7b8018cae79388c1e9c28160d135b84c59db0f58348901a2b"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/8a8488ab06bd6c602ddc_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17199,
+    "sha256": "e039c833b3f1f8ca95c42bbe897aa370c663983e93bd76363ababaff2173bf3d"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/8d46fae71b8656f4d074_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17483,
+    "sha256": "3819b3a5a21de1aa26e2f97974831834b884d7e0ccdbeeeb2541acc888c5a976"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/9769f5cf4dc04e3bbdc9_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 82825,
+    "sha256": "58a14d64b900c3d6b8d99b1887d048ff415cba90645e74877a3be1fe24ea475f"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/9769f5cf4dc04e3bbdc9_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 19121,
+    "sha256": "42bd7f9231fcd147cd4681782d6163c3e3e379c1b52aba0135441c4326de6d87"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/9769f5cf4dc04e3bbdc9_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 1536,
+    "sha256": "7e81bf8c02572745c2e7ddcc60362aaa87ce843b9bd279c9dfd7e80ac715b258"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/a04a842d71a3f1d594ef_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17411,
+    "sha256": "a157267b15e7fd1b990406fb911240a678c1538d2d31e07b60f354e08cab11d9"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/a2df10e2c6dd7d4786a4_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 18129,
+    "sha256": "ab6fe68657bbafea0f7959939072eb4918ba8df4270cdff9a30d86741b859f8f"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/aaeddc8ef255da0d0d48_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 25738,
+    "sha256": "c0ce282d6ec76269dc02a083a2c1b02499d70f59df50c4be284b2c30397770d2"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/c65892d56939c773e602_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 3521855,
+    "sha256": "80031e95355a5f2812c87c0d98cadeb8e6297f9dd05d42d9cc0cf685c7ca9124"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/c65892d56939c773e602_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 34986,
+    "sha256": "7e425ea515e343c90382586f5032122c2d5c8e92221e74ef96dad1cdc395c693"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/c65892d56939c773e602_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 23576,
+    "sha256": "5fcddf5744e1336aa9039228c940242960200848eb6bc518c8b78f3fff39833e"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/c7ebcef1ef33ffad3e49_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17735,
+    "sha256": "041350a21ac022941f6e0a4b8cf48f1dd4b4ea380b82e1114448c05ea1918098"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/cae4fee929810e9cb1b9_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 55520,
+    "sha256": "129a99c5def14d215bd01279df229814c5401e369fcd8b04af5588cbbf109b90"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/cae4fee929810e9cb1b9_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 19094,
+    "sha256": "03c406fddf2320fcc4142744244b5c60e82ab8b89490703cd0e9258d60ea6bda"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/cae4fee929810e9cb1b9_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 1236,
+    "sha256": "92705072427d517c446bd56b54452dbc5e3d5c5b9d04046bdd0023aabec6d764"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/d256eef43480ef13f96b_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17157,
+    "sha256": "5f1749e098fc46a7b8018cae79388c1e9c28160d135b84c59db0f58348901a2b"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/dcc7b11045fc72e85af2_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 7102,
+    "sha256": "83c0a2a5f1fc2cf124998da5527bb128447d7545c48608a9464af08c2365e6a3"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/dcc7b11045fc72e85af2_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17731,
+    "sha256": "4716546775cb1a45ce12a6c2b899d54a9e766037d6fe2387a76611a501bd3e50"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/dcc7b11045fc72e85af2_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 534,
+    "sha256": "110ef9581fbca7c26f2b4c78e6e30c1b90a920e210db2ac30b6313707447d0c2"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/ddcd5b5e7bba22b42aaa_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17840,
+    "sha256": "0b2a5bea3b79633dd6a32d5ce9260d8e17f70463530c1ed0343a43428b61bd0a"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/e9ec3b34392eaa81e3e6_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 39987,
+    "sha256": "11d81fc89ba20256ea1cfb090bc465dd770a6ee0b8976231248d925288f3fb9f"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/e9ec3b34392eaa81e3e6_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17907,
+    "sha256": "3817ef266a0f0d9e240bc8159d6ea147881643ec928bed26baa0be7e304da211"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/e9ec3b34392eaa81e3e6_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 845,
+    "sha256": "d960f062f515b51dfa51bcc37b3759a2a3e1eca168cecebcea021db903b8350b"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/f3247e2bed2a92980bf9_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 7319,
+    "sha256": "f32618be5b36e695b0bcd47c053f1c349976dd9f79601c52c18f8f5d5eae9aaa"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/f3247e2bed2a92980bf9_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17615,
+    "sha256": "f028c52f758e0fbdf6d48779295a54f603a8ccbd90cb9c3bd433d7226ed6cc11"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/f3247e2bed2a92980bf9_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 370,
+    "sha256": "4ca59a22ae3021e7851ca5906425d31aef7e741d73c2be52e5ef30d843317cad"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/f4a01820f8e54c6940d5_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 17985,
+    "sha256": "ca00c32fbaadbc339ca8ba81e14e591a30100dd85fef3b7ae284baaefaaa028d"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/f4a7bcd454024a01cb0a_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 52132,
+    "sha256": "43ffdf6606976593e97ff3637605d78360e24ea6eff9911ca31eff369f0ec770"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/f4a7bcd454024a01cb0a_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 19821,
+    "sha256": "6e644ec393d85526d0737fa22f3fb10120e7d7ce62262908dbf14d219028bc41"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/f4a7bcd454024a01cb0a_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 1205,
+    "sha256": "2c50c94633fb06620ca2afcb9b3ed53722f5284251cb91566946e59586ea23c8"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/inventory.json",
+    "phase": 2,
+    "change": "created",
+    "purpose": "inventory report",
+    "bytes": 569604,
+    "sha256": "64e4db0633018001965742d12f3cff9a28eac50b4a405b039dc8a98faace095f"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/raw_overlay.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw overlay",
+    "bytes": 3024522,
+    "sha256": "b4ab63a66afe7770cbcd1d700e974654fda8f18751dafb5e10451d36d8cdd00e"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase1/20261207T104952Z_b862eb31ff/support_overlay.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "support overlay",
+    "bytes": 3050274,
+    "sha256": "a6de2f8858391669cbab1c53cfa345bc1cec7bbe7f9b7f627e9201c4488b577d"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/006a76163b710bd89ec8_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9625,
+    "sha256": "d16571cb424000d6f9cc3c9b3409ddd2dae50c3e7b40c8bef19c93b56e26e391"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/033cc206a157e5b137b0_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 2419506,
+    "sha256": "7fd53edddf8798e054835aeb7bc4166bd1a14db5178a5eeb7ef34ff1aa4c1e10"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/033cc206a157e5b137b0_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 18511,
+    "sha256": "ff1ded5fea7c01396a6ad9861f7b57dd053fc4867740ef8dbd2ced37c61da540"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/033cc206a157e5b137b0_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 12937,
+    "sha256": "14417563306f32cd077425fdce54bf87587afbd9470a2b538c1e99d617f9bed1"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/087e445758b82b53425b_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9793,
+    "sha256": "986a4788298723b650f387f530ab50f834ecc2c1d127910aa4ae9ef5b29630d5"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/2529a20f61a6d96770c3_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 675808,
+    "sha256": "4fae4ec9109dc3f4409b56be94e963f6749e3325a368c67d274a00d8a0cc6414"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/2529a20f61a6d96770c3_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 15310,
+    "sha256": "16d7d3c6ae97a3ad498cc37c8b667e9e05e1ffd5d0efaee53b0dd1636889c5d8"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/2529a20f61a6d96770c3_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 6142,
+    "sha256": "c60d9f443a7bbb6798c2072dcaf195fa37aee3bc189a57c1825ecde7e6d8aa28"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/2590f82ff2ceae840143_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 12043,
+    "sha256": "aefe320c673f0659d28d708bef54107a702448b886d2c9048b24195fdf6c81ec"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/2c5a3d72af7205637895_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9849,
+    "sha256": "5c0607c464b90e8b3c02b35de03b3490e16a3fefdabcc840a8331e4f6ea71862"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/323a70994fb287012e0e_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 18390,
+    "sha256": "fa07d92b82daf6b785f6ba330cd743c81c894b9bbc6db0c1eb7fbd868def697d"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/323a70994fb287012e0e_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 10376,
+    "sha256": "2c1af5b6434fc2f16dd2864696eff586d1fb015125d7aaebcee080ac5e7a2f17"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/323a70994fb287012e0e_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 578,
+    "sha256": "5a0fbc7d92c91af016fa0cfeade6d381c62a89dc19865ba1b2fc2cb3a422cc80"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/3be8b3d3c3ac4081e968_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9625,
+    "sha256": "d16571cb424000d6f9cc3c9b3409ddd2dae50c3e7b40c8bef19c93b56e26e391"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/4325bd665ceffc10486f_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9711,
+    "sha256": "8cbfb88f4cb76642c8fabb2c042768216ff2998da9502e0851c9758e285f39d7"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/4951b4b0576b90f3ef54_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 17718,
+    "sha256": "c70b3c1dcf6e87ffff0eba69778fe6ff1fc65a88b5d0a8d1fef957b4ce36985f"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/4951b4b0576b90f3ef54_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 10311,
+    "sha256": "8aa0b1e6688015e3bfb93681b58a6eafd382b053dbd5798225db6ed0d6a52744"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/4951b4b0576b90f3ef54_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 577,
+    "sha256": "60e66d1bea3ae6e51a042ee7dd1ea89cd875c559ba41de0066ff51b78962a18b"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/542ddaf14ed56d5b7fe6_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9736,
+    "sha256": "ef4464334490410215b11e5e66c3f2d15f9b26cf9938cead4194d36d3544af42"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/5ea4d973d8afaca3977b_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 7500,
+    "sha256": "b57d821ca6ce38254d19c4ba587eaee79fd3017a8e351deca55821f9f82d4a85"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/5ea4d973d8afaca3977b_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 10890,
+    "sha256": "d24ecf8219abcc24b88fc3ddd93f5bbfe90f21ea55087f12906fe6b43d438147"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/5ea4d973d8afaca3977b_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 485,
+    "sha256": "fbbf1db90576002b74c810c4b4e963026a8178424fe4bbb436f037cce4b2a43b"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/757120db8a03c10502d7_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9719,
+    "sha256": "3bf63a6378f5fd2f2c75cbcccb734ff72bb4bdad9051bb35764baa7a2be8baf3"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/768485e11ef6d4e1db32_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 17109,
+    "sha256": "769adf1575176558f8ae5ae48d80d9efa77669a5a39ad5ba0c135b1180d8f6b2"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/768485e11ef6d4e1db32_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 10411,
+    "sha256": "1f7486d912a1b1d270df90115d4bc326513bc847bc433a3a0a950bccaaf895c7"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/768485e11ef6d4e1db32_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 547,
+    "sha256": "6691fb78062e9680e3608af70b2dacec4833585aa5cd33e79fd4b4bf25439fc7"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/78f12fb5007343c50756_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 11660,
+    "sha256": "27691f6075b6ca11e10a2a0e0c6801702e8fcafb12e50abbee0047e6e86019e1"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/8681e06ac1adcbb4d131_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9625,
+    "sha256": "d16571cb424000d6f9cc3c9b3409ddd2dae50c3e7b40c8bef19c93b56e26e391"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/9365948cee0e104d09ea_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9771,
+    "sha256": "2e1d1b6e10c37f6e072351688d5fe77649c79cf156589724dd44a8ab865e2e27"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/a18f9ae99f130b539777_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 18973,
+    "sha256": "5ab08895078e1400db78237d7d42721b4f2b806a121f2452990b2af57d6fa8dc"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/a18f9ae99f130b539777_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 10275,
+    "sha256": "aa5fbb2a8b25824b0f2561a0a2f2f68c07f03c570233e1b717a83b521c4d9738"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/a18f9ae99f130b539777_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 586,
+    "sha256": "f123189ab03118923bc037bececfaeec7596e3e0ad06fcfbe64c36d63b55c6a7"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/a318ff5a2c5d17343efa_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9699,
+    "sha256": "e679f71e34692a4ef7e76ace2632ea9dba797674465cd12959f1e6bc63fa48a3"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/acd672b81b8c10d2904b_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 10946,
+    "sha256": "2c9fc150786f4f782bb80035f43a0ab032d2b0914d60692530191abbcfdc6aba"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/b102d9b2856ec011edb6_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9625,
+    "sha256": "d16571cb424000d6f9cc3c9b3409ddd2dae50c3e7b40c8bef19c93b56e26e391"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/b34f3aca2fc8f81f571b_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 10001,
+    "sha256": "aa045218fd71670d2ee12d0ae14273b3165e3a46e695bcc6ed061e94dd39f42c"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/bed4b786c9ac5a6628c1_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9625,
+    "sha256": "d16571cb424000d6f9cc3c9b3409ddd2dae50c3e7b40c8bef19c93b56e26e391"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/c1aa19dd715bae407c6c_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 10024,
+    "sha256": "4aa3ae1228ffb92214e044ec1c42c26a97e6684c0a1facabfca7f9d9f02316ee"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/c343be12747bffc36b63_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9625,
+    "sha256": "d16571cb424000d6f9cc3c9b3409ddd2dae50c3e7b40c8bef19c93b56e26e391"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/c59042d6813309554f9c_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 13082,
+    "sha256": "4f3d01997be645469c6f13a0693b19146a302530d3fbd2b0f6aa9310d93f8533"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/caf6afd66186641b32ef_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9625,
+    "sha256": "d16571cb424000d6f9cc3c9b3409ddd2dae50c3e7b40c8bef19c93b56e26e391"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/cdf1ec1e743630a5a71f_cad.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "original-pixel CAD crop",
+    "bytes": 8738,
+    "sha256": "6673a69c80392a31df3dc46cf761319761abc3015fa84a11ec279a9a968de2ba"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/cdf1ec1e743630a5a71f_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 10370,
+    "sha256": "3085bec3887c65e8010daf2b5148092777aadec5bd6fbe9c793dcf46f90e24b4"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/cdf1ec1e743630a5a71f_support.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "ROI-local support mask",
+    "bytes": 562,
+    "sha256": "ff1ef8f602d555da674cf2e296e9bd0b45ac60f8a3b3891c1eb2827ad42ae13a"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/da2fa33bf4681ceba001_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9625,
+    "sha256": "d16571cb424000d6f9cc3c9b3409ddd2dae50c3e7b40c8bef19c93b56e26e391"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/ec9ee620e590c80bd9cc_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 12576,
+    "sha256": "536998bee16cd36561434c83a6e8a73619622726da3957cf344586658f822873"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/f29ac866f524b313220f_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9625,
+    "sha256": "d16571cb424000d6f9cc3c9b3409ddd2dae50c3e7b40c8bef19c93b56e26e391"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/f5b09358063c270e2ae1_raw.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw full-resolution binary mask",
+    "bytes": 9625,
+    "sha256": "d16571cb424000d6f9cc3c9b3409ddd2dae50c3e7b40c8bef19c93b56e26e391"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/inventory.json",
+    "phase": 2,
+    "change": "created",
+    "purpose": "inventory report",
+    "bytes": 205319,
+    "sha256": "d473395b1be1c63e197d4d39fd0133b81a73791358f75e3058d74de2e244134c"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/raw_overlay.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "raw overlay",
+    "bytes": 1840049,
+    "sha256": "93d1b4cb7317431a3f478d5e4981ad2d6dcb4791f7da4356704b117418c10c9f"
+  },
+  {
+    "path": "outputs/diagnostics/TestCase2/20261207T105000Z_c76f837d45/support_overlay.png",
+    "phase": 2,
+    "change": "created",
+    "purpose": "support overlay",
+    "bytes": 1857660,
+    "sha256": "38762ea1c5dbbbeadcb74fb19633457259bf0df40317eca463027fee2dac97d0"
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T105805Z_c03d3a9089/after_hypothesis.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "after_hypothesis.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "0069068e1e0495ae87e28f40b08431f0916accde49402d2011dd1fe9abaf63e6"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T105805Z_c03d3a9089/before_unregistered.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "before_unregistered.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "b739a3d750659e96ec792675aa0696dcfd086202bd43f1de70db50a44c75e29d"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T105805Z_c03d3a9089/real_edges.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "real_edges.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "f114b55d2e2c268a20820ab496b865db7aebd78012423206855a5b5fe54beae0"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T105805Z_c03d3a9089/structural_anchors.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "structural_anchors.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T105901Z_bc3a6fae86/after_hypothesis.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "after_hypothesis.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "0069068e1e0495ae87e28f40b08431f0916accde49402d2011dd1fe9abaf63e6"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T105901Z_bc3a6fae86/before_unregistered.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "before_unregistered.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "b739a3d750659e96ec792675aa0696dcfd086202bd43f1de70db50a44c75e29d"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T105901Z_bc3a6fae86/real_edges.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "real_edges.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "f114b55d2e2c268a20820ab496b865db7aebd78012423206855a5b5fe54beae0"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T105901Z_bc3a6fae86/registration.json",
+    "phase": 3,
+    "change": "created",
+    "purpose": "registration.json",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "8437b8306701df1a833ced755330bf3c911ba395ffd7dfc42fb8331ac5713e56"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T105901Z_bc3a6fae86/structural_anchors.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "structural_anchors.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T110030Z_c818f39665/after_hypothesis.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "after_hypothesis.png",
+    "run_status": "current",
+    "sha256": "bbbe42cf1aa0c7245fde2c3603d77dd9b67c523d7e70f454d721816fe1e44de1"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T110030Z_c818f39665/before_unregistered.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "before_unregistered.png",
+    "run_status": "current",
+    "sha256": "b739a3d750659e96ec792675aa0696dcfd086202bd43f1de70db50a44c75e29d"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T110030Z_c818f39665/real_edges.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "real_edges.png",
+    "run_status": "current",
+    "sha256": "f114b55d2e2c268a20820ab496b865db7aebd78012423206855a5b5fe54beae0"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T110030Z_c818f39665/registration.json",
+    "phase": 3,
+    "change": "created",
+    "purpose": "registration.json",
+    "run_status": "current",
+    "sha256": "aad33333dbc45c60dd39c1582cc5661aa42b774e9bcf9de548467b6c48c3aaef"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00/20261207T110030Z_c818f39665/structural_anchors.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "structural_anchors.png",
+    "run_status": "current",
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage/20261207T105902Z_4709e56ed6/after_hypothesis.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "after_hypothesis.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "013c73d5c4e4ea6a16bbe39ede747e3d3f661d09f5d64fb03d6b268faaa02a64"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage/20261207T105902Z_4709e56ed6/before_unregistered.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "before_unregistered.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "d52f68f327f2f9d202ae9c48df8d587664b0ac41b330bc1bb6fa599d86fabbe4"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage/20261207T105902Z_4709e56ed6/real_edges.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "real_edges.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "fbf584a95be001e1701cd9b0b0b49bbfbd58510692a6111a551bd5fb42965f48"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage/20261207T105902Z_4709e56ed6/registration.json",
+    "phase": 3,
+    "change": "created",
+    "purpose": "registration.json",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "c8f0fca8dd00653a6440bae735bfe1cdbee5143691886a4fe1b32d4911b0c6a7"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage/20261207T105902Z_4709e56ed6/structural_anchors.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "structural_anchors.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage/20261207T110031Z_7bd57d6029/after_hypothesis.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "after_hypothesis.png",
+    "run_status": "current",
+    "sha256": "8f2e3689831a4a6789cc6203f97b8956079774c1f9e51401a59033c3ef31b5da"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage/20261207T110031Z_7bd57d6029/before_unregistered.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "before_unregistered.png",
+    "run_status": "current",
+    "sha256": "d52f68f327f2f9d202ae9c48df8d587664b0ac41b330bc1bb6fa599d86fabbe4"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage/20261207T110031Z_7bd57d6029/real_edges.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "real_edges.png",
+    "run_status": "current",
+    "sha256": "fbf584a95be001e1701cd9b0b0b49bbfbd58510692a6111a551bd5fb42965f48"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage/20261207T110031Z_7bd57d6029/registration.json",
+    "phase": 3,
+    "change": "created",
+    "purpose": "registration.json",
+    "run_status": "current",
+    "sha256": "201e1d00187068084b6b5cc46b9f327af32a710b63a97a2c581d9a96bc57b9de"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage/20261207T110031Z_7bd57d6029/structural_anchors.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "structural_anchors.png",
+    "run_status": "current",
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage2/20261207T105903Z_41191b4901/after_hypothesis.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "after_hypothesis.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "0d89606003d97d1a7691c95a56d99fa42d19a4d59c5f90dc395c1ebb7b4cf3be"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage2/20261207T105903Z_41191b4901/before_unregistered.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "before_unregistered.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "b4cbb2a35affbaca6dc1f61204069e94f862de10be0c07988b036e3fbdb58551"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage2/20261207T105903Z_41191b4901/real_edges.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "real_edges.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "55cfad4ac26b37b1cd3b3fa816424019bdea898712ff590afcc27e01f370a8e2"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage2/20261207T105903Z_41191b4901/registration.json",
+    "phase": 3,
+    "change": "created",
+    "purpose": "registration.json",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "5b076e50dd57050d9cdd6f07f9b340804a0c0b8494221a31532598cca7f958e8"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage2/20261207T105903Z_41191b4901/structural_anchors.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "structural_anchors.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage2/20261207T110032Z_2e97a1b0bb/after_hypothesis.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "after_hypothesis.png",
+    "run_status": "current",
+    "sha256": "d2728c2258a03893326e4afc27af3999fd302a8a6a9d5451fb72228933a3ac7d"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage2/20261207T110032Z_2e97a1b0bb/before_unregistered.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "before_unregistered.png",
+    "run_status": "current",
+    "sha256": "b4cbb2a35affbaca6dc1f61204069e94f862de10be0c07988b036e3fbdb58551"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage2/20261207T110032Z_2e97a1b0bb/real_edges.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "real_edges.png",
+    "run_status": "current",
+    "sha256": "55cfad4ac26b37b1cd3b3fa816424019bdea898712ff590afcc27e01f370a8e2"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage2/20261207T110032Z_2e97a1b0bb/registration.json",
+    "phase": 3,
+    "change": "created",
+    "purpose": "registration.json",
+    "run_status": "current",
+    "sha256": "a2725ef4836dc9483a0800608eb1d2cb8563b10b880d7609854553c83ca6e5ae"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage2/20261207T110032Z_2e97a1b0bb/structural_anchors.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "structural_anchors.png",
+    "run_status": "current",
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage3/20261207T105904Z_e565c4de44/after_hypothesis.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "after_hypothesis.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "656c92271349fbee355f69c77ebb068a1a1de877ff3ad8acdea97c78649112ba"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage3/20261207T105904Z_e565c4de44/before_unregistered.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "before_unregistered.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "dca68480d5038ce2ffa4f4a2691e0e29af0ee00adc5152a2e3b56e4c322bcd1e"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage3/20261207T105904Z_e565c4de44/real_edges.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "real_edges.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "86aedb6ce2ba17d9fba786f403b1ff866379a27e56d1fb6f318b8fd616dc5830"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage3/20261207T105904Z_e565c4de44/registration.json",
+    "phase": 3,
+    "change": "created",
+    "purpose": "registration.json",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "881de9be3086c4465593e9484ce1b8b3927367b8db0e927eb8262f8b06177922"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage3/20261207T105904Z_e565c4de44/structural_anchors.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "structural_anchors.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage3/20261207T110033Z_be2b79147c/after_hypothesis.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "after_hypothesis.png",
+    "run_status": "current",
+    "sha256": "f6bd01c5a33bf4ae3d701f187e5dd70ed2753fa281d9f2365e39e4731b0290c5"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage3/20261207T110033Z_be2b79147c/before_unregistered.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "before_unregistered.png",
+    "run_status": "current",
+    "sha256": "dca68480d5038ce2ffa4f4a2691e0e29af0ee00adc5152a2e3b56e4c322bcd1e"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage3/20261207T110033Z_be2b79147c/real_edges.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "real_edges.png",
+    "run_status": "current",
+    "sha256": "86aedb6ce2ba17d9fba786f403b1ff866379a27e56d1fb6f318b8fd616dc5830"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage3/20261207T110033Z_be2b79147c/registration.json",
+    "phase": 3,
+    "change": "created",
+    "purpose": "registration.json",
+    "run_status": "current",
+    "sha256": "05599d57b16ab561bb4e08b18a911e27121c355cbe315b16bbc77358a82d906d"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase1/BG_00_TestImage3/20261207T110033Z_be2b79147c/structural_anchors.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "structural_anchors.png",
+    "run_status": "current",
+    "sha256": "7fc6aaf816302648866c6c4189c7442d958d83247de6f2e7cf24aa02f9154528"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase2/BG_00/20261207T105907Z_2b4c16f349/after_hypothesis.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "after_hypothesis.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "b761afdf23371965bf672c909f3d11f5794af244716190374b86d781b581e697"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase2/BG_00/20261207T105907Z_2b4c16f349/before_unregistered.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "before_unregistered.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "d7e91d1eb525a4eb47a8c4e0268d9fa06c2054b9e0fbd035cdfae857f4837160"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase2/BG_00/20261207T105907Z_2b4c16f349/real_edges.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "real_edges.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "c043c974ce62bd6741db5a2d51ad0b9014b6e105dd574f8e1a1b3de2bf8de417"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase2/BG_00/20261207T105907Z_2b4c16f349/registration.json",
+    "phase": 3,
+    "change": "created",
+    "purpose": "registration.json",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "c2b4377e71615c46cdb58059862448762b03b40edda7f5a57a21aec33ad25a3f"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase2/BG_00/20261207T105907Z_2b4c16f349/structural_anchors.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "structural_anchors.png",
+    "run_status": "superseded_or_incomplete",
+    "sha256": "715642215456ea3f0a4dee2f3b389bdef35d046cf61d1b1c0596474f0ad39140"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase2/BG_00/20261207T110036Z_34e150cdea/after_hypothesis.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "after_hypothesis.png",
+    "run_status": "current",
+    "sha256": "fa31bc4f504b2ee09289e0858ee919fb428723ab4c0436e53b90bf5f6fb73a85"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase2/BG_00/20261207T110036Z_34e150cdea/before_unregistered.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "before_unregistered.png",
+    "run_status": "current",
+    "sha256": "d7e91d1eb525a4eb47a8c4e0268d9fa06c2054b9e0fbd035cdfae857f4837160"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase2/BG_00/20261207T110036Z_34e150cdea/real_edges.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "real_edges.png",
+    "run_status": "current",
+    "sha256": "c043c974ce62bd6741db5a2d51ad0b9014b6e105dd574f8e1a1b3de2bf8de417"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase2/BG_00/20261207T110036Z_34e150cdea/registration.json",
+    "phase": 3,
+    "change": "created",
+    "purpose": "registration.json",
+    "run_status": "current",
+    "sha256": "01864caf4ccb5fdc811d1de30c115d1a5b799f7567c1730123ee00beee6571cf"
+  },
+  {
+    "path": "outputs/diagnostics/registration/TestCase2/BG_00/20261207T110036Z_34e150cdea/structural_anchors.png",
+    "phase": 3,
+    "change": "created",
+    "purpose": "structural_anchors.png",
+    "run_status": "current",
+    "sha256": "715642215456ea3f0a4dee2f3b389bdef35d046cf61d1b1c0596474f0ad39140"
+  }
+]

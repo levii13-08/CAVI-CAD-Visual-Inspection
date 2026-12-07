@@ -1,0 +1,65 @@
+{
+  "phase": 1,
+  "date": "2026-12-07",
+  "algorithm": "sha256",
+  "comparison": "before implementation versus after pytest and CLI",
+  "unchanged": true,
+  "files": {
+    "dataset\\TestCase1\\0000.json": {
+      "sha256": "f64c97772050c504af2fa2bf9d2907abe66f10f8c270f09006e4d0abc80a9c47",
+      "size": 2832,
+      "mtime_ns": "1796578414007624900"
+    },
+    "dataset\\TestCase1\\BG_00.png": {
+      "sha256": "e99f2690fe67cdc9726b598b030c4780d5f588b90dc3461c62e72724270cf57c",
+      "size": 6317610,
+      "mtime_ns": "1796578439436697600"
+    },
+    "dataset\\TestCase1\\BG_00_TestImage.png": {
+      "sha256": "c43df0f9deca8d2c09ec0314fb4b44efb1b5a71d474a1c9d40032b6d8f96f30e",
+      "size": 5424269,
+      "mtime_ns": "1796578427776784500"
+    },
+    "dataset\\TestCase1\\BG_00_TestImage2.png": {
+      "sha256": "cfecbe27794020c509734ad308d214a5a976b2fedaddeab771a7efef1b4e4147",
+      "size": 5512418,
+      "mtime_ns": "1796578431756585900"
+    },
+    "dataset\\TestCase1\\BG_00_TestImage3.png": {
+      "sha256": "d888575f897dd2a0f1a136a4a3b3d140a2023b576344d2f8d7da1515bf32aaa2",
+      "size": 7236647,
+      "mtime_ns": "1796578438895489000"
+    },
+    "dataset\\TestCase1\\FG_00.png": {
+      "sha256": "064a6642709aa753bf1d4fe89cb1cfc4e9b508c14d97f3d9deba5bef8ec5e2be",
+      "size": 4756494,
+      "mtime_ns": "1796578438387184800"
+    },
+    "dataset\\TestCase1\\Mask_00_00.bmp": {
+      "sha256": "0e9239db7e4632854ba2dfa5e51837cf760f16b6d2c71471469cdac98ad35908",
+      "size": 48771126,
+      "mtime_ns": "1796578483379049200"
+    },
+    "dataset\\TestCase2\\0000.json": {
+      "sha256": "1de5917f5369ad77829ba1a1b5d1dfa728a2d71af587a25e5db89f7d58eba0e2",
+      "size": 2505,
+      "mtime_ns": "1796621294273711200"
+    },
+    "dataset\\TestCase2\\BG_00.png": {
+      "sha256": "383c3b0207499c36a3c77b0fe973120a9db72e64c63f7ad4c9254a3e402e7b99",
+      "size": 5790228,
+      "mtime_ns": "1796621294400914500"
+    },
+    "dataset\\TestCase2\\FG_00.png": {
+      "sha256": "78fd50523fe01cb57c10956f5a27f484637fcd23f5a9b90b33b58deab407ef97",
+      "size": 2854266,
+      "mtime_ns": "1796621294321255000"
+    },
+    "dataset\\TestCase2\\Mask_00_00.bmp": {
+      "sha256": "81a80e8e1984a503a7f8367205341f36d2a32f5b236662a3eeb5981d20c2ef6f",
+      "size": 25259062,
+      "mtime_ns": "1796621294544258200"
+    }
+  },
+  "mtime_encoding": "Decimal string preserves nanosecond integers across JavaScript/JSON consumers; values checked against original pre-implementation command output."
+}

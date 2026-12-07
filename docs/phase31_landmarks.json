@@ -1,0 +1,353 @@
+{
+  "usage": "Evaluation only; never imported by registration or used to fit/select transforms. Same-agent visual verification, not an external blinded annotation.",
+  "items": [
+    {
+      "case": "TestCase1",
+      "image": "BG_00.png",
+      "labels": [
+        "front_top_left",
+        "front_top_right",
+        "front_bottom_right",
+        "front_bottom_left",
+        "back_top_left",
+        "back_top_right"
+      ],
+      "cad_xy": [
+        [
+          1260.0,
+          831.6
+        ],
+        [
+          3064.32,
+          776.16
+        ],
+        [
+          2812.32,
+          2051.28
+        ],
+        [
+          1456.56,
+          2116.8
+        ],
+        [
+          1446.48,
+          221.76
+        ],
+        [
+          2600.64,
+          196.56
+        ]
+      ],
+      "real_xy": [
+        [
+          1260.0,
+          831.6
+        ],
+        [
+          3054.24,
+          781.2
+        ],
+        [
+          2817.36,
+          2066.4
+        ],
+        [
+          1451.52,
+          2131.92
+        ],
+        [
+          1441.44,
+          231.84
+        ],
+        [
+          2545.2,
+          201.6
+        ]
+      ],
+      "annotation_uncertainty_px": 15.120000000000001,
+      "note": "Manual visual reading of 800x600 coordinate-grid previews, independently of feature fitting. Rounded structural corner estimates; not survey ground truth. Related Case1 variants visually share these structural corners."
+    },
+    {
+      "case": "TestCase1",
+      "image": "BG_00_TestImage.png",
+      "labels": [
+        "front_top_left",
+        "front_top_right",
+        "front_bottom_right",
+        "front_bottom_left",
+        "back_top_left",
+        "back_top_right"
+      ],
+      "cad_xy": [
+        [
+          1260.0,
+          831.6
+        ],
+        [
+          3064.32,
+          776.16
+        ],
+        [
+          2812.32,
+          2051.28
+        ],
+        [
+          1456.56,
+          2116.8
+        ],
+        [
+          1446.48,
+          221.76
+        ],
+        [
+          2600.64,
+          196.56
+        ]
+      ],
+      "real_xy": [
+        [
+          1260.0,
+          831.6
+        ],
+        [
+          3054.24,
+          781.2
+        ],
+        [
+          2817.36,
+          2066.4
+        ],
+        [
+          1451.52,
+          2131.92
+        ],
+        [
+          1441.44,
+          231.84
+        ],
+        [
+          2545.2,
+          201.6
+        ]
+      ],
+      "annotation_uncertainty_px": 15.120000000000001,
+      "note": "Manual visual reading of 800x600 coordinate-grid previews, independently of feature fitting. Rounded structural corner estimates; not survey ground truth. Related Case1 variants visually share these structural corners."
+    },
+    {
+      "case": "TestCase1",
+      "image": "BG_00_TestImage2.png",
+      "labels": [
+        "front_top_left",
+        "front_top_right",
+        "front_bottom_right",
+        "front_bottom_left",
+        "back_top_left",
+        "back_top_right"
+      ],
+      "cad_xy": [
+        [
+          1260.0,
+          831.6
+        ],
+        [
+          3064.32,
+          776.16
+        ],
+        [
+          2812.32,
+          2051.28
+        ],
+        [
+          1456.56,
+          2116.8
+        ],
+        [
+          1446.48,
+          221.76
+        ],
+        [
+          2600.64,
+          196.56
+        ]
+      ],
+      "real_xy": [
+        [
+          1260.0,
+          831.6
+        ],
+        [
+          3054.24,
+          781.2
+        ],
+        [
+          2817.36,
+          2066.4
+        ],
+        [
+          1451.52,
+          2131.92
+        ],
+        [
+          1441.44,
+          231.84
+        ],
+        [
+          2545.2,
+          201.6
+        ]
+      ],
+      "annotation_uncertainty_px": 15.120000000000001,
+      "note": "Manual visual reading of 800x600 coordinate-grid previews, independently of feature fitting. Rounded structural corner estimates; not survey ground truth. Related Case1 variants visually share these structural corners."
+    },
+    {
+      "case": "TestCase1",
+      "image": "BG_00_TestImage3.png",
+      "labels": [
+        "front_top_left",
+        "front_top_right",
+        "front_bottom_right",
+        "front_bottom_left",
+        "back_top_left",
+        "back_top_right"
+      ],
+      "cad_xy": [
+        [
+          1260.0,
+          831.6
+        ],
+        [
+          3064.32,
+          776.16
+        ],
+        [
+          2812.32,
+          2051.28
+        ],
+        [
+          1456.56,
+          2116.8
+        ],
+        [
+          1446.48,
+          221.76
+        ],
+        [
+          2600.64,
+          196.56
+        ]
+      ],
+      "real_xy": [
+        [
+          1260.0,
+          831.6
+        ],
+        [
+          3054.24,
+          781.2
+        ],
+        [
+          2817.36,
+          2066.4
+        ],
+        [
+          1451.52,
+          2131.92
+        ],
+        [
+          1441.44,
+          231.84
+        ],
+        [
+          2545.2,
+          201.6
+        ]
+      ],
+      "annotation_uncertainty_px": 15.120000000000001,
+      "note": "Manual visual reading of 800x600 coordinate-grid previews, independently of feature fitting. Rounded structural corner estimates; not survey ground truth. Related Case1 variants visually share these structural corners."
+    },
+    {
+      "case": "TestCase2",
+      "image": "BG_00.png",
+      "labels": [
+        "outer_TL",
+        "outer_TR",
+        "outer_BR",
+        "outer_BL",
+        "cover_TL",
+        "cover_TR",
+        "cover_BR",
+        "cover_BL"
+      ],
+      "cad_xy": [
+        [
+          540.4975,
+          286.50666666666666
+        ],
+        [
+          2361.5025,
+          326.4
+        ],
+        [
+          2292.58,
+          1570.3466666666666
+        ],
+        [
+          598.5375,
+          1599.36
+        ],
+        [
+          1037.465,
+          612.9066666666666
+        ],
+        [
+          1904.4375,
+          627.4133333333333
+        ],
+        [
+          1889.9275,
+          1298.3466666666666
+        ],
+        [
+          1044.72,
+          1305.6
+        ]
+      ],
+      "real_xy": [
+        [
+          547.7525,
+          304.64
+        ],
+        [
+          2350.62,
+          333.6533333333333
+        ],
+        [
+          2270.815,
+          1577.6
+        ],
+        [
+          627.5575,
+          1606.6133333333332
+        ],
+        [
+          1037.465,
+          634.6666666666666
+        ],
+        [
+          1897.1825,
+          638.2933333333333
+        ],
+        [
+          1886.3,
+          1312.8533333333332
+        ],
+        [
+          1066.485,
+          1320.1066666666666
+        ]
+      ],
+      "annotation_uncertainty_px": 10.8825,
+      "note": "Manual visual reading of 800x600 coordinate-grid previews, independently of feature fitting. Rounded structural corner estimates; not survey ground truth. Related Case1 variants visually share these structural corners."
+    }
+  ]
+}

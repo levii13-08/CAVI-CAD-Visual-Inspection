@@ -1,0 +1,9 @@
+{
+  "name_patterns": {
+    "washer": "washer",
+    "bolt": "bolt",
+    "nut": "nut",
+    "plate_or_housing": "plate|cover|box"
+  },
+  "anchor_min_rendered_fraction": 0.08
+}
