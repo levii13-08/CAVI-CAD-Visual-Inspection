@@ -1,0 +1,23 @@
+{
+  "purpose": "User-confirmed development checks for the targeted visual review. Never an inference input.",
+  "confirmed_present": [
+    ["TestCase1", "BG_00_TestImage.png", 6, "lower-left washer"],
+    ["TestCase1", "BG_00_TestImage.png", 8, "lower-right washer"],
+    ["TestCase1", "BG_00_TestImage.png", 7, "upper-left washer"],
+    ["TestCase1", "BG_00_TestImage.png", 25, "upper-left head"],
+    ["TestCase1", "BG_00_TestImage2.png", 6, "lower-left washer"],
+    ["TestCase1", "BG_00_TestImage2.png", 8, "lower-right washer"],
+    ["TestCase1", "BG_00_TestImage2.png", 7, "upper-left washer"],
+    ["TestCase1", "BG_00_TestImage2.png", 25, "upper-left head"],
+    ["TestCase1", "BG_00_TestImage3.png", 6, "lower-left washer"],
+    ["TestCase1", "BG_00_TestImage3.png", 8, "lower-right washer"]
+  ],
+  "preserve": [
+    ["TestCase1", "BG_00_TestImage3.png", 7, "PRESENT"],
+    ["TestCase1", "BG_00_TestImage3.png", 25, "UNCERTAIN"],
+    ["TestCase1", "BG_00_TestImage.png", 10, "ABSENT"],
+    ["TestCase1", "BG_00_TestImage.png", 24, "ABSENT"],
+    ["TestCase2", "BG_00.png", 30, "ABSENT"],
+    ["TestCase2", "BG_00.png", 31, "ABSENT"]
+  ]
+}

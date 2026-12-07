@@ -11,12 +11,14 @@ from uuid import uuid4
 import cv2
 import numpy as np
 
+from .annotations import draw_labels, draw_paths, label_spec, reference_paths
 from .classical import assign, candidates, deduplicate, edge_distance, evidence, verdict
 from .data_loader import load_image, load_parts
 from .inventory import _save
 from .mask_parser import decode_mask, extract_parts
 from .reference_audit import category
 from .decision import absence_pattern, geometry, site_evidence
+from .fastener import verify_washer_rim
 from .registration import project_box
 from .schemas import InputError
 from .structure import StructuralVerifier, observed_edge_segments
@@ -78,6 +80,8 @@ def inspect_case(case, root, *, mode="classical", device="cpu", extractor=None, 
     contours,_=cv2.findContours(structural.astype(np.uint8),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)
     part_geometry=[geometry(item,category(item.part_name,categories["name_patterns"]),rendered_area)
                    for item in parts]
+    cad_paths=[reference_paths(item,kind=="washer") if item.bbox else []
+               for item,(kind,_) in zip(parts,part_geometry)]
     owner_centers=[(item.part_id, (item.bbox[0]+item.bbox[2])/2,
                     (item.bbox[1]+item.bbox[3])/2, math.sqrt(4*item.area/math.pi),
                     kind=="washer") for item,(kind,shape) in zip(parts,part_geometry)
@@ -151,6 +155,20 @@ def inspect_case(case, root, *, mode="classical", device="cpu", extractor=None, 
                     x0,y0,x1,y1=item.bbox
                     displacement=float(np.linalg.norm(np.array(proposal["center"])-[(x0+x1)/2,(y0+y1)/2])/diameter)
                     cues=evidence(photo.pixels,item,proposal,edges,occupied)
+                    rule=config["classes"].get(kind)
+                    if (kind in {"bolt","nut"} and rule and not expanded and not row["site_pattern"]
+                            and displacement<=.25 and rule["edge_max"]<proposal["score"]<=1.12*rule["edge_max"]
+                            and cues["E2_valid"] and cues["E3_valid"]
+                            and cues["luminance_delta"]>=max(8,rule["luminance_min"])
+                            and cues["texture_range"]>=20):
+                        segments,coverage=observed_edge_segments(cues["observed_contours"],
+                            cues["contour_offset"],edges,diameter)
+                        points=np.asarray([p for segment in segments for p in segment])
+                        quadrants=(np.unique(points>proposal["center"],axis=0).shape[0]
+                                   if len(points) else 0)
+                        cues["head_boundary_support"]=coverage
+                        cues["head_boundary_quadrants"]=quadrants
+                        cues["head_boundary_verified"]=coverage>=.35 and quadrants>=3
                     proposal.update(evidence=cues,displacement_diameters=displacement,
                                     assignment_cost=proposal["score"]+.035*displacement)
                     px,py=map(int,proposal["center"])
@@ -188,14 +206,51 @@ def inspect_case(case, root, *, mode="classical", device="cpu", extractor=None, 
             elif item.status=="SUPPORTED_ROI":
                 row["reason"]="Image grids differ and a validated coordinate prior was not supplied."
             rows.append(row)
+        preliminary=assign(rows,gated=True)
+        for item,row in zip(parts,rows):
+            if row["category"]!="washer" or not row["candidates"] or row["site_pattern"]:
+                continue
+            if any(c["eligible"] for c in row["candidates"]):
+                continue
+            x0,y0,x1,y1=item.bbox
+            for index,other in enumerate(rows):
+                box=other["cad_bbox"]
+                if other["category"] not in {"bolt","nut"} or not box or other["site_pattern"]:
+                    continue
+                head_origin=np.array([(box[0]+box[2])/2,(box[1]+box[3])/2])
+                if not (x0<head_origin[0]<x1 and y0<head_origin[1]<y1):
+                    continue
+                head=preliminary.get(index)
+                if head is None or head["displacement_diameters"]>.40:
+                    continue
+                competing=any(c.get("slot")==head["slot"] and c["assignment_cost"]-head["assignment_cost"]<.008
+                              for rival in rows if rival is not other for c in rival["candidates"])
+                if competing:
+                    continue
+                rim=verify_washer_rim(photo.pixels,item,head,box)
+                if rim:
+                    # Keep chamfer and rim evidence separate. Cost keeps a rim
+                    # proposal comparable with other washer assignment options.
+                    cost=.045+.025*(1-rim["rim_coverage"])+.035*rim["displacement_diameters"]
+                    rim.update(score=cost,assignment_cost=cost,eligible=True,score_kind="rim_assignment_cost",
+                               paired_head_id=other["part_id"],
+                               evidence={"rim_verified":True,"rim_sectors":rim["rim_sectors"],
+                                         "rim_coverage":rim["rim_coverage"],
+                                         "rim_quadrants":rim["rim_quadrants"],
+                                         "rim_median_contrast":rim["rim_median_contrast"],"E1_chamfer":None,
+                                         "E2_valid":False,"E3_valid":False})
+                    row["candidates"].append(rim)
         if extractor is not None:
             from .appearance import add_appearance
             add_appearance(extractor,mode,cad,photo,parts,rows)
         assignments=assign(rows,gated=True)
         winning_slots={c["slot"]:i for i,c in assignments.items() if c is not None}
         real=photo.pixels[:,:,:3].copy();cad_view=cad.pixels[:,:,:3].copy()
+        real_labels,cad_labels=[],[]
         for index,(item,row) in enumerate(zip(parts,rows)):
             candidate=assignments.get(index)
+            reference=cad_paths[index]
+            washer=row["category"]=="washer"
             if candidate:
                 cues=candidate["evidence"]
                 row["evidence"]=cues
@@ -209,8 +264,18 @@ def inspect_case(case, root, *, mode="classical", device="cpu", extractor=None, 
                     row["reason"]="Competing identity or contradictory expected-site evidence."
                 elif row["status"]=="PRESENT":
                     row["observed_region"]={k:candidate[k] for k in ("bbox","center","angle","scale")}
-                    segments, coverage=observed_edge_segments(cues["observed_contours"],
-                        cues["contour_offset"],edges,row["diameter"])
+                    if cues.get("rim_verified"):
+                        segments,coverage=candidate["edge_segments"],candidate["rim_coverage"]
+                    elif washer and reference:
+                        x0,y0,x1,y1=item.bbox
+                        center=((x0+x1)/2,(y0+y1)/2)
+                        transform=cv2.getRotationMatrix2D(center,-candidate["angle"],candidate["scale"])
+                        transform[:,2]+=np.subtract(candidate["center"],center)
+                        paths=[path@transform[:,:2].T+transform[:,2] for path in reference]
+                        segments,coverage=observed_edge_segments(paths,[0,0],edges,row["diameter"],closed=False)
+                    else:
+                        segments,coverage=observed_edge_segments(cues["observed_contours"],
+                            cues["contour_offset"],edges,row["diameter"])
                     row["observed_region"].update(edge_segments=segments,boundary_support=coverage)
                     row["visibility"]="observed candidate"
             elif row["status"]=="UNCERTAIN":
@@ -227,31 +292,31 @@ def inspect_case(case, root, *, mode="classical", device="cpu", extractor=None, 
             color=COLORS[row["status"]]
             if item.bbox:
                 x0,y0,x1,y1=item.bbox
-                region=cad_view[y0:y1,x0:x1]
-                selection=item.binary_mask>0
-                region[selection]=region[selection]*.55+np.array(color)*.45
-                cv2.putText(cad_view,str(item.mask_value),(x0,y0),cv2.FONT_HERSHEY_SIMPLEX,.8,color,2)
+                if row["geometry"]["structural_anchor"]:
+                    region=cad_view[y0:y1,x0:x1]
+                    selection=item.binary_mask>0
+                    region[selection]=region[selection]*.78+np.array(color)*.22
+                else:
+                    draw_paths(cad_view,reference,color,closed=not washer)
+                cad_labels.append(label_spec(row,reference,item.bbox,color))
                 if same_grid and row["status"]!="NOT_VERIFIABLE":
-                    if row.get("structural_boundary") and row["status"]=="PRESENT":
-                        cv2.polylines(real,[np.array(row["observed_region"]["contour"],np.int32)],True,color,4)
-                        cv2.putText(real,f'{item.mask_value} PRESENT structure',
-                                    tuple(row["observed_region"]["bbox"][:2]),cv2.FONT_HERSHEY_SIMPLEX,.9,color,3)
-                        continue
-                    box=candidate["bbox"] if candidate and row["status"]=="PRESENT" else item.bbox
-                    qualifier=" approx"
-                    if row["status"]=="PRESENT":
-                        observed=row["observed_region"]
-                        if observed["boundary_support"]>=.45 and observed["edge_segments"]:
-                            cv2.polylines(real,[np.asarray(s,np.int32) for s in observed["edge_segments"]],False,color,4)
-                            qualifier=""
-                        else:
-                            cv2.rectangle(real,tuple(box[:2]),tuple(box[2:]),color,3)
-                    elif row["status"]=="ABSENT":
-                        for contour in item.contours:
-                            cv2.polylines(real,[np.asarray(contour,np.int32)],True,color,4)
+                    observed=row["observed_region"]
+                    box=observed["bbox"] if observed else item.bbox
+                    if observed and "contour" in observed:
+                        paths,closed,approx=[np.asarray(observed["contour"])],True,False
+                    elif observed and observed["edge_segments"]:
+                        paths=[np.asarray(s) for s in observed["edge_segments"]]
+                        closed,approx=False,observed["boundary_support"]<.35
+                    elif observed:
+                        paths=[np.asarray([box[:2],[box[2]-1,box[1]],
+                                           [box[2]-1,box[3]-1],[box[0],box[3]-1]])]
+                        closed,approx=True,True
                     else:
-                        cv2.rectangle(real,tuple(box[:2]),tuple(box[2:]),color,3)
-                    cv2.putText(real,f'{item.mask_value} {row["status"]}{qualifier}',tuple(box[:2]),cv2.FONT_HERSHEY_SIMPLEX,.8,color,2)
+                        paths,closed,approx=reference,not washer,True
+                    draw_paths(real,paths,color,closed=closed)
+                    real_labels.append(label_spec(row,paths,box,color,approx))
+        draw_labels(real,real_labels)
+        draw_labels(cad_view,cad_labels)
         for view in [real,cad_view]:
             for i,(status,color) in enumerate(COLORS.items()):
                 cv2.putText(view,status,(15,30+35*i),cv2.FONT_HERSHEY_SIMPLEX,.8,color,2)

@@ -1,5 +1,66 @@
 # Phase 3.2 dataset audit and validation
 
+## Final visual corrections
+
+The earlier completion table below remains the comparison baseline. The user
+confirmed ten additional visible components during visual review. These labels
+are stored in `docs/visual_correction_labels.json` for offline evaluation and
+integration tests. The detector does not load them.
+
+| Confirmed observations | Before | Corrected |
+|---|---:|---:|
+| Lower-left and lower-right washers in the three edited Case1 photos | 0/6 PRESENT, 6 UNCERTAIN | 6/6 PRESENT |
+| Upper-left washer and head in TestImage and TestImage2 | 0/4 PRESENT, 4 UNCERTAIN | 4/4 PRESENT |
+
+A partial washer stencil includes an occlusion seam where the CAD head
+overlaps it. Fitting the entire visible contour could therefore fail even when
+the photo shows a clear outer rim. The secondary verifier excludes the matched
+head before testing a bounded ellipse against lightness changes on its inner
+and outer sides. Support must cover multiple sectors in three quadrants. A
+controlled negative with a bright head and an unrelated straight edge remains
+unverified, while a partially visible elliptical rim is recovered.
+
+The upper-left head in the first two edits narrowly missed the original
+chamfer cutoff. A separate near-site verification checks edge support across
+quadrants, positive local contrast and texture. It applies only to close
+geometry matches without contradictory expected-site evidence. The altered
+TestImage3 head remains UNCERTAIN and its washer remains PRESENT.
+
+| Supplied image | Present | Absent | Uncertain | Not verifiable |
+|---|---:|---:|---:|---:|
+| TestCase1/BG_00.png | 12 | 0 | 2 | 18 |
+| TestCase1/BG_00_TestImage.png | 10 | 2 | 2 | 18 |
+| TestCase1/BG_00_TestImage2.png | 12 | 0 | 2 | 18 |
+| TestCase1/BG_00_TestImage3.png | 11 | 0 | 3 | 18 |
+| TestCase2/BG_00.png | 5 | 2 | 1 | 24 |
+
+The additional four promoted results are on the related Case1 base photograph
+and outside the ten newly confirmed observations. These counts are descriptive,
+with no independent generalization claim. No global matching threshold changed.
+
+The latest JSON reports are indexed by `outputs/visual_corrections_evaluation.json`.
+Each report directory also contains `report.csv` and all three overlays.
+The final five-image gallery is `outputs/visual_corrections_gallery.jpg`.
+The two annotation lanes distinguish head and washer verdicts using separate
+outlines and leader lines. Uncertain and absent locations still carry the
+approximate marker where applicable.
+
+- Ran `$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD='1'` followed by
+  `.\.venv\Scripts\python.exe -m pytest -q`. **73 passed** in 128.69 s,
+  with three optional xFormers warnings (`logs/visual_corrections_tests.txt`).
+- Ran `python -m cavi inspect --root . --mode classical` and repeated with
+  `--mode hybrid`. All five images exported in each mode. Both runs agreed on
+  all verdicts and overlay pixels. Each JSON report and CSV contains 32 rows.
+  All 36 previously present and four previously absent verdicts were retained,
+  as were all six previously verified structural statuses.
+- Reproduced the before/after comparison with `python -m cavi.evaluate
+  --visual-baseline outputs/completion_evaluation.json --output
+  outputs/visual_corrections_evaluation.json logs/visual_corrections_classical.json
+  logs/visual_corrections_hybrid.json`.
+- Visually inspected the five real/CAD pairs and checked original-coordinate
+  bounds. All 11 dataset hashes and modification times match the Phase 1
+  snapshot.
+
 ## Completion verification
 
 The assignment workflow passed verification on the supplied inputs. The

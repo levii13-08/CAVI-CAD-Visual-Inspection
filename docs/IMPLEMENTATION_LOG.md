@@ -4,6 +4,8 @@
 
 - Date: 2026-12-07 (Asia/Calcutta).
 - Current implementation: final classical inspection, optional AI evidence and Streamlit.
+- Final visual corrections add bounded washer rim verification, complementary
+  head evidence and separate head/washer label lanes.
 - Completion update adds dedicated major-surface boundary verification, guarded
   wider hardware proposals and observed-edge annotation. Results are in
   [TEST_RESULTS.md](TEST_RESULTS.md).
@@ -623,6 +625,27 @@ report.csv summarizes decisions. cad.png colors sanitized support. real.png mark
 candidate contour hypotheses for PRESENT and approximate CAD regions for unresolved
 items. Source masks remain authoritative. No evaluation manifest enters inference.
 ## Final delivery file map
+
+### Visual corrections
+
+- `src/cavi/fastener.py` fits a local CAD-seeded ellipse and tests distributed
+  lightness steps, excluding an independently assigned head and transparent
+  pixels. The pipeline invokes it only for unresolved washers.
+- `src/cavi/pipeline.py` verifies borderline local heads using photo edges,
+  contrast and texture. It supplies confirmed head matches to the washer
+  verifier and retains the existing assignment and absence logic.
+- `src/cavi/classical.py` recognizes the secondary evidence and resets slot
+  indices before each assignment pass. Primary class thresholds are unchanged.
+- `src/cavi/structure.py` can trace open arcs for washer overlays.
+- `src/cavi/annotations.py` draws separate washer arcs and head outlines,
+  with leader lines and collision-free label lanes on original-size images.
+- `docs/visual_correction_labels.json` supplies ten development observations
+  and explicit preservation checks to the offline evaluator and integration
+  test. `src/cavi/evaluate.py --visual-baseline` adds before/after review without
+  entering the runtime path.
+- `tests/unit/test_fastener_rim.py` tests a partial oblique rim and a head with
+  no washer. `tests/integration/test_classical_reports.py` verifies the targeted
+  observations and structural verdicts through the shipped CLI.
 
 ### Completion changes
 

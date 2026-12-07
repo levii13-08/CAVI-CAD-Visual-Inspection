@@ -65,13 +65,51 @@ def evaluate(root, summaries):
             "scope":"Development labels only. Related photos and development thresholds preclude independent accuracy."}
 
 
+def visual_review(root, paths, baseline):
+    labels = manifest_json(root/"docs/visual_correction_labels.json")
+
+    def read_verdicts(report_paths):
+        verdicts={}
+        for path in report_paths:
+            report=manifest_json(Path(path))
+            for row in report["items"]:
+                verdicts[(report["case"],Path(report["image"]).name,row["mask_value"])]=row["status"]
+        return verdicts
+
+    old=read_verdicts(manifest_json(baseline)["reports"]["classical"])
+    review={}
+    for mode,new_paths in paths.items():
+        new=read_verdicts(new_paths)
+        targets=[]
+        for case,image,part,description in labels["confirmed_present"]:
+            key=(case,image,part)
+            targets.append({"case":case,"image":image,"mask_value":part,"location":description,
+                            "expected":"PRESENT","before":old[key],"after":new[key]})
+        preserved=[]
+        for case,image,part,expected in labels["preserve"]:
+            key=(case,image,part)
+            preserved.append({"case":case,"image":image,"mask_value":part,"expected":expected,
+                              "before":old[key],"after":new[key]})
+        changes=[{"case":key[0],"image":key[1],"mask_value":key[2],"before":verdict,"after":new[key]}
+                 for key,verdict in old.items() if new[key]!=verdict]
+        review[mode]={"targets":targets,"preservation_checks":preserved,
+                      "all_changed_verdicts":changes,
+                      "previous_decisive_preserved":all(new[k]==v for k,v in old.items()
+                                                        if v in {"PRESENT","ABSENT"})}
+    return review
+
+
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root",type=Path,default=Path("."))
     parser.add_argument("--output",type=Path,default=Path("outputs/final_evaluation.json"))
+    parser.add_argument("--visual-baseline",type=Path,
+                        help="Previous completion evaluation for the offline visual corrections comparison.")
     parser.add_argument("summaries",nargs="+",type=Path)
     args=parser.parse_args()
     result=evaluate(args.root,args.summaries)
+    if args.visual_baseline:
+        result["visual_corrections"]=visual_review(args.root,result["reports"],args.visual_baseline)
     target=args.root/args.output
     target.write_text(json.dumps(result,indent=2),encoding="utf-8")
     print(target)

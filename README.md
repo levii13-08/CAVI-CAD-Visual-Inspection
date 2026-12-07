@@ -6,6 +6,10 @@ is supplied separately; a fresh clone opens the dashboard in upload mode.
 
 ## Reviewer quick start
 
+The [latest visual corrections](docs/TEST_RESULTS.md#final-visual-corrections)
+cover the reviewed washer and fastener misses. Annotated images identify each
+head and washer separately with leader lines.
+
 The final pipeline verifies major surfaces from direction-compatible photo
 boundaries, checks contested hardware with a wider search, and traces visible
 hardware edge segments where supported. The dashboard and CLI share this engine.

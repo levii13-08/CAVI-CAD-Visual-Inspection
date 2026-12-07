@@ -119,6 +119,7 @@ def assign(rows, *, gated=False):
     slots=[]
     for row in rows:
         for candidate in row["candidates"]:
+            candidate.pop("slot", None)
             if gated and not candidate.get("eligible"):
                 continue
             kind = ("head" if row["category"] in {"bolt", "nut"} else row["category"]) if gated else row["category"]
@@ -149,4 +150,8 @@ def verdict(cues, category, config):
                 cues["luminance_delta"]>=rule["luminance_min"] and
                 cues["texture_range"]>=rule["texture_min"]):
             return "PRESENT","Assigned boundary fit, relative luminance and texture meet provisional class rules."
+        if category in {"bolt","nut"} and cues.get("head_boundary_verified"):
+            return "PRESENT","Near-site head is supported by photo edges, contrast and texture."
+    if category=="washer" and cues.get("rim_verified"):
+        return "PRESENT","Distributed outer rim evidence remains after masking the matched head."
     return "UNCERTAIN","Evidence does not meet provisional presence rules. Finite search and unverified visibility prevent absence."

@@ -71,7 +71,7 @@ class StructuralVerifier:
                 "contour":simplified.tolist()}
 
 
-def observed_edge_segments(contours, offset, edges, diameter):
+def observed_edge_segments(contours, offset, edges, diameter, *, closed=True):
     """Follow observed edges near a fitted hardware boundary, preserving gaps."""
     radius = max(2, min(7, round(.03*diameter)))
     segments, matched, total = [], 0, 0
@@ -81,7 +81,8 @@ def observed_edge_segments(contours, offset, edges, diameter):
         if len(points)<3:
             continue
         current=[]
-        for a,b in zip(points,np.roll(points,-1,axis=0)):
+        pairs=zip(points,np.roll(points,-1,axis=0)) if closed else zip(points[:-1],points[1:])
+        for a,b in pairs:
             vector=b-a
             length=np.linalg.norm(vector)
             if length<1:
